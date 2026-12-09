@@ -103,6 +103,36 @@
     </style>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<style id="sgx-elevate-layer">
+/* SGX Design System v2026.10 - capa visual aditiva (Elevate SGX, lote piloto).
+   Solo anade tokens, tipografia, foco visible y guardas moviles.
+   No redefine el diseno propio de esta app: usa :where() de baja
+   especificidad para que las reglas del repo siempre ganen. */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Chakra+Petch:wght@400;600&family=Exo+2:wght@400;600&family=Share+Tech+Mono&display=swap');
+:root{
+  --SGX_Yellow:#FDCC0D; --SGX_Cyan:#00DDFF; --SGX_Blue:#32527B;
+  --SGX_Orange:#B87000; --SGX_Neon_Orange:#FFBB00; --SGX_Grey:#888888;
+  --SGX_Dark_Grey:#333333; --SGX_Metal_Dark:#1A1A1A; --SGX_Black_Base:#050505;
+  --SGX_Cream:#FFF9E2; --cut-lg:15px; --cut-md:10px;
+  --space-xs:5px; --space-sm:10px; --space-md:15px; --space-lg:20px; --space-xl:40px;
+}
+html,body{overflow-x:hidden !important;}
+:where(body){font-family:'Exo 2',system-ui,sans-serif;background-color:var(--SGX_Black_Base);color:#FFFFFF;}
+:where(h1,h2,h3){font-family:'Orbitron','Exo 2',sans-serif;letter-spacing:.02em;}
+:where(button,[role="button"],input[type="button"],input[type="submit"]){min-height:44px;font-family:'Chakra Petch','Exo 2',sans-serif;}
+:where(code,pre,kbd){font-family:'Share Tech Mono',ui-monospace,monospace;}
+img,video,canvas{max-width:100% !important;}
+:focus-visible{outline:2px solid var(--SGX_Cyan);outline-offset:2px;}
+html{scrollbar-color:var(--SGX_Dark_Grey) var(--SGX_Metal_Dark);}
+::-webkit-scrollbar{width:10px;height:10px;}
+::-webkit-scrollbar-track{background:var(--SGX_Metal_Dark);}
+::-webkit-scrollbar-thumb{background:var(--SGX_Dark_Grey);border:2px solid var(--SGX_Metal_Dark);}
+@media (max-width:640px){
+  :where(body){padding-left:max(0px,env(safe-area-inset-left));padding-right:max(0px,env(safe-area-inset-right));}
+  :where(button,[role="button"],input[type="button"],input[type="submit"]){min-height:48px;}
+  :where(h1){font-size:clamp(1.35rem,6vw,2rem);}
+}
+</style>
 </head>
 <body>
 
